@@ -2,6 +2,12 @@
 var update_log = {
     "updates": [
       {
+        "date": "December 25 2026",
+        "content": [
+            "Merry Christmas! I finished Ruki, Rokka and Skript's character art.",
+          ]
+      },
+      {
         "date": "September 30 2024",
         "content": [
             "Brand new Characters page! Now it works as a dynamic single page. I've also redone all the character art, only missing Ruki, Rokka and Skript.",
